@@ -10,7 +10,7 @@ Aplicativo mobile desenvolvido em **React Native** com **Expo (SDK 56)** para au
 
 ## 🔗 Links do Projeto
 
-- **Executar no Expo Snack:** [Acesse o projeto no Expo Snack](https://snack.expo.dev/@heitorsantoscreate/onde-parei) *(atualize com o seu link permanente gerado no Snack)*
+- **Executar no Expo Snack:** [Acesse o projeto no Expo Snack](https://snack.expo.dev/@heitossantosdev/onde-parei-app) 
 - **Repositório GitHub:** [https://github.com/Heitorsantoscreate/onde-parei-app](https://github.com/Heitorsantoscreate/onde-parei-app)
 
 ---
