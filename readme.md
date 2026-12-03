@@ -1,6 +1,6 @@
 # 🚗 Onde Parei — Estacionamento Inteligente
 
-Aplicativo mobile desenvolvido em **React Native** com **Expo (SDK 56)** para auxiliar motoristas a registrarem a localização GPS exata de onde estacionaram seus veículos, acompanharem a distância de retorno em tempo real, visualizarem o ponto no **Google Maps** e programarem alertas locais antes do vencimento do tempo da vaga.
+Aplicativo mobile desenvolvido em **React Native** com **(compatível com SDK 56 na web e testado também no Expo Go em SDK 58 no celular)** para auxiliar motoristas a registrarem a localização GPS exata de onde estacionaram seus veículos, acompanharem a distância de retorno em tempo real, visualizarem o ponto no **Google Maps** e programarem alertas locais antes do vencimento do tempo da vaga.
 
 > **Trabalho Prático de Desenvolvimento Mobile**  
 > **Aluno:** Heitor Correia Dos Santos — **Matrícula:** 01841124  
